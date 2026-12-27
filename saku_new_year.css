@@ -450,6 +450,32 @@ div.sign {
 	}
 }
 
+@media (min-width: 769px) {
+	@supports (animation-timeline: view()) {
+
+		body {
+			timeline-scope: --records;
+		}
+
+		div.content {
+			view-timeline-name: --records;
+			view-timeline-inset: 475px 0px;
+		}
+
+		[href="#footer"],
+		[onclick="window.scroll({top: 0,behavior: 'smooth'})"] {
+			animation: hide-buttons linear both;
+			animation-timeline: --records;
+			animation-range: cover calc(100% - 40px) cover 100%;
+		}
+	}
+}
+
+@keyframes hide-buttons {
+	from { opacity: 1; visibility: visible; }
+	to   { opacity: 0; visibility: hidden; }
+}
+
 /* ========================================
 🌸 ЗАГОЛОВКИ ЗАПИСЕЙ
 ======================================== */
