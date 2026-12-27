@@ -39,6 +39,14 @@ div {
 	transition: 0.4s!important;
 }
 
+@media (min-width: 769px) {
+	div.content {
+		align-self: flex-start !important;
+		height: max-content !important;
+		min-height: 0 !important;
+	}
+}
+
 /* ========================================
 🌸 ТЕКСТ
 ======================================== */
